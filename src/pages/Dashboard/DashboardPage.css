@@ -1,0 +1,13 @@
+.dashboard-page__title {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 28px 0;
+  letter-spacing: -0.01em;
+}
+
+.dashboard-page__cards {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}

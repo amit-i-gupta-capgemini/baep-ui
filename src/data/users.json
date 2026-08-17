@@ -1,0 +1,92 @@
+[
+  {
+    "id": "usr_1786717432635_jrkoh",
+    "name": "Amit Gupta",
+    "email": "amitgupta@gmail.com",
+    "role": "Admin",
+    "status": "Active",
+    "walletAddress": "0xc14eFEe7CdFCEcBb459ADFDe8ED2Cf",
+    "createdDate": "Aug 14, 2026",
+    "avatar": ""
+  },
+  {
+    "id": "usr_3",
+    "name": "Amit Sharah",
+    "email": "amitrsonn@gmail.com",
+    "role": "Manager",
+    "status": "Inactive",
+    "walletAddress": "0x91F562E49c234aCd953a6697dFe29Eb3",
+    "createdDate": "Dec 20, 2023",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "usr_4",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@baep.in",
+    "role": "Admin",
+    "status": "Active",
+    "walletAddress": "0x5A128B45C2283e160D5b4a1191F562E4",
+    "createdDate": "Jan 15, 2024",
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "usr_5",
+    "name": "Vikram Patel",
+    "email": "vikram.patel@exchange.in",
+    "role": "Trader",
+    "status": "Active",
+    "walletAddress": "0x89C143B801D382B2155F37a1e0b57C60",
+    "createdDate": "Feb 02, 2024",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "usr_6",
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@assetcore.io",
+    "role": "Auditor",
+    "status": "Active",
+    "walletAddress": "0x12E49c234aCd953a6697dFe29Eb35A12",
+    "createdDate": "Mar 10, 2024",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "usr_7",
+    "name": "Rohit Verma",
+    "email": "rohit.verma@finblock.in",
+    "role": "Manager",
+    "status": "Active",
+    "walletAddress": "0x67A1e0b57C608B4592cF2283Fe160d5b",
+    "createdDate": "Apr 18, 2024",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "usr_8",
+    "name": "Deepa Mehta",
+    "email": "deepa.mehta@baep.in",
+    "role": "Auditor",
+    "status": "Inactive",
+    "walletAddress": "0x44D953a6697dFe29Eb35A128B45C2283",
+    "createdDate": "May 22, 2024",
+    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "usr_9",
+    "name": "Rajesh Gupta",
+    "email": "rajesh.gupta@traders.net",
+    "role": "Trader",
+    "status": "Active",
+    "walletAddress": "0x33B82155F37a1e0b57C608B4592cF228",
+    "createdDate": "Jun 05, 2024",
+    "avatar": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "usr_10",
+    "name": "Sneha Reddy",
+    "email": "sneha.reddy@baep.in",
+    "role": "Trader",
+    "status": "Active",
+    "walletAddress": "0x77Fe29Eb35A128B45C2283e160D5b4a1",
+    "createdDate": "Jul 11, 2024",
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&auto=format&fit=crop&q=80"
+  }
+]
